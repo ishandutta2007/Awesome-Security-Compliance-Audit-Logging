@@ -101,6 +101,16 @@ Star the repo if you find it useful!
 - **auditchain without a seal key is vulnerable to rewrite**: Without `seal_key`, tampering is still detected by integrity—but anyone who can write the log can rewrite it and re-seal it [citation:2]. **Use a seal key when attackers might have write access**; keep the key outside the log (env var, secret manager, file) [citation:2].
 - **Tail truncation requires checkpoints**: The chain alone cannot detect someone deleting the last records—the remaining chain still links cleanly [citation:2]. **Checkpoints are signed anchors** ("at seq N, the chain hash was H") that you store **outside the log's trust boundary** and verify against later [citation:2].
 - **Drata SOC 2 failure point**: **GCP Data Access audit logs are off by default**—must be explicitly enabled at the organization level to satisfy SOC 2 evidence requirements [citation:14]. Without it, Drata cannot pull the evidence auditors expect, and the gap appears as a control failure [citation:14].
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Security-Compliance-Audit-Logging&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Security-Compliance-Audit-Logging&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Security & Compliance Audit Logging**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
 - **Elastic 365-day retention is a minimum mechanism**: Data stream lifecycle retention is based on backing-index lifecycle timing, not an exact per-event deletion deadline—a successful read-back proves configuration, not a year of availability [citation:5]. **Rehearse retrieving the oldest required records** [citation:5].
 - **AuditD rule design matters as much as collection**: Kernel-level syscall and file monitoring only covers activity your rules are watching [citation:11]. Raw AuditD logs are verbose and dense—one action can produce several related records sharing an event ID [citation:11].
 - **Graylog AuditD Processing Pack requires a commercial license**: It requires a **Graylog Illuminate license** with Graylog Enterprise or Graylog Security, running Graylog 6.1.3+ [citation:11].
