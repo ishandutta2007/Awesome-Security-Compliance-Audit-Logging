@@ -20,6 +20,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global security information and event management (SIEM) and compliance audit logging market is estimated at **$6.5B–$8.2B** (2025–2026), driven by SOC 2, ISO 27001, HIPAA, and AI governance mandates. The sector is **moderately fragmented**: enterprise incumbents (Splunk, CrowdStrike, Datadog, Elastic) dominate large-scale log retention and SIEM workflows, while specialized compliance automation platforms (Vanta, Drata) and detection-as-code challengers (Panther) capture fast-growing mid-market and cloud-native segments.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
