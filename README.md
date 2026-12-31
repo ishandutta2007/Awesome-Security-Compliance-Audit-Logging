@@ -22,38 +22,19 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Splunk Cloud](https://www.splunk.com/)**  
-  **Enterprise SIEM and centralized log analytics with compliance frameworks**—**$675/month** (5 GB/day baseline, annual) to ~$2,000/month for 20 GB/day [citation:15]. **Audit Trail app** monitors user activities and knowledge object changes from `index=_audit` [citation:7]. **Structured Audit Trail Log v2** complies with CIM and uses comprehensive metadata [citation:7]. **No free tier**; 15-day trial with 5 GB/day limit [citation:15]. **Best for**: enterprises needing mature compliance correlation rules and audit dashboards—accepting significant monthly cost and no free tier.
-
-- **[Datadog Audit Trail](https://www.datadoghq.com/)**  
-  **Platform governance recording user actions, API calls, and configuration changes**—**$0.10 per ingested GB**; **$1.06–$2.50 per 1M indexed events** [citation:1]. **Search and analyze for up to 90 days**; archive for long-term retention [citation:8]. **Compliance readiness**: captures audit events across configuration, access, and billing assets—export for HIPAA, PCI, SOX, GDPR reporting [citation:8]. **Best for**: Datadog customers wanting audit visibility across the platform—accepting that Audit Trail is excluded from the free-forever tier [citation:1].
-
-- **[Dynatrace Audit Trail (Grail)](https://www.dynatrace.com/)**  
-  **Built-in immutable audit logging powered by Grail**—tracks user logins, configuration changes, RBAC updates, and DQL queries [citation:1]. **Pricing**: **$7/host/month** (Foundation); **$29/host/month** (Infra); **$0.20/GiB** Grail log ingestion [citation:1]. **Best for**: Dynatrace customers wanting audit trails within the Grail data lakehouse—accepting per-host and per-GiB pricing.
-
-- **[Sumo Logic](https://www.sumologic.com/)**  
-  **Cloud-native SIEM with pre-built audit and compliance apps**—**Sumo Logic Audit** app presents account management, user activities, and Library content management from audit index events [citation:6]. **Microsoft Graph Azure AD Reporting** app available [citation:6]. **Compliance**: HIPAA, FedRAMP-Moderate Authorized, ISO 27001 [citation:6]. **Best for**: security operations teams wanting audit queries and dashboards within Sumo Logic—accepting credit-based Flex pricing.
-
-- **[Panther](https://panther.com/)**  
-  **Detection-as-code SIEM with audit log ingestion**—**$3,000/month** baseline; annual enterprise minimums typically **$50,000/year** [citation:15]. **Audit log ingestion enabled on every instance by default** [citation:12]. **New sources**: Cursor audit logs via HTTP webhook, Palo Alto NGFW logs, on-prem logs via Panther Log Forwarder [citation:12]. **Best for**: security teams wanting detection-as-code with audit log analysis—accepting enterprise minimums and no free tier [citation:15].
-
-- **[CrowdStrike Falcon LogScale](https://www.crowdstrike.com/)**  
-  **High-throughput, index-free log management for forensic search**—**~$5.95/GB** pay-as-you-go; **~$2,000–$2,700 per GB/day/year** [citation:1]. **Free tier**: **10 GB/day third-party log ingestion** (7-day retention) for Falcon Insight XDR customers [citation:1]. **Best for**: security teams needing sub-second forensic search across petabytes—accepting per-GB pricing that scales with volume.
-
-- **[Elastic Security](https://www.elastic.co/)**  
-  **Full-stack SIEM and security analytics on Elasticsearch**—**$0.09/GB** ingested (Security Analytics Essentials serverless); **$0.11/GB** (Complete) [citation:15]. **Free forever**: **50 GB free ingest/month** on Serverless Security Essentials [citation:15]. **365-day audit logging**: EDOT Collector ships audit logs to Elasticsearch; one ES|QL query runs unchanged against hot data and searchable snapshots—investigate a year-old event the way you investigate yesterday's [citation:5]. **Best for**: Elastic-centric teams wanting long-retention audit logging with searchable snapshots—accepting that storing logs does not establish compliance [citation:5].
-
-- **[Vanta](https://www.vanta.com/)**  
-  **Compliance automation platform**—**Automated Test History** shows how consistent compliance has been for a control over time; **Audit Activity tab** tracks when tests were reviewed or used as audit evidence [citation:13]. **Critical distinction**: **View History** displays full test results within the audit window including dates before the audit was created; **Audit Activity** only tracks usage from the date the audit is created [citation:13]. **Best for**: organizations wanting continuous compliance evidence with test history—accepting that deleting an integration permanently impacts compliance visibility [citation:13].
-
-- **[Drata](https://drata.com/)**  
-  **Compliance automation with continuous evidence collection**—connects to Okta, Azure AD, AWS, GCP, GitHub, Jamf, CrowdStrike; pulls access logs, configuration snapshots, vulnerability scan results, and endpoint compliance data on a scheduled basis [citation:14]. **Critical failure point**: **GCP Data Access audit logs are off by default** and must be explicitly enabled at the organization level to satisfy SOC 2 evidence requirements—without it, Drata cannot pull the evidence auditors expect [citation:14]. **Best for**: organizations wanting continuous SOC 2 evidence collection—accepting that cloud telemetry must be configured correctly from day one [citation:14].
-
-- **[LogRhythm](https://www.logrhythm.com/)**  
-  **SIEM with NEI 08-09 compliance package**—bundled reports, investigations, alarms, and log source lists [citation:9]. **Retention guidance**: the period between reports generated for auditing should never exceed the retention period—if logs are retained for 14 days, audit reports should be generated in 14-day intervals [citation:9]. **Best for**: organizations in regulated industries needing bundled compliance reporting—accepting that compliance packages must be run no less than monthly [citation:9].
-
-- **[SolarWinds Security Event Manager](https://www.solarwinds.com/)**  
-  **SIEM with firewall and router security auditing**—**starts at $1,789** [citation:10]. **300+ built-in audit report templates** for PCI DSS, SOX, HIPAA, DISA STIG [citation:10]. **Real-time event correlation** for ICMP/IP traffic, malware, asymmetric routing, IPsec failure, anonymous web traffic [citation:10]. **Best for**: organizations needing firewall/router audit trails with out-of-the-box compliance templates—accepting that it is a commercial SIEM platform.
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Splunk Cloud](https://www.splunk.com/)** | Enterprise SIEM and centralized log analytics with compliance frameworks and Audit Trail app (`index=_audit`). | $675/mo (5 GB/day baseline, annual) | 15-day free trial (5 GB/day limit) | $4.2B ARR ($28B Cisco acq.) |
+| **[CrowdStrike Falcon LogScale](https://www.crowdstrike.com/)** | High-throughput, index-free log management for sub-second forensic search across petabytes. | $5.95/GB pay-as-you-go | 10 GB/day free (7-day retention) for Falcon Insight XDR | $4.0B ARR ($85B+ market cap) |
+| **[Datadog Audit Trail](https://www.datadoghq.com/)** | Platform governance recording user actions, API calls, and configuration changes with 90-day search. | $0.10/GB ingested + $1.06/1M indexed events | 14-day free trial (excluded from free-forever tier) | $2.7B ARR ($45B+ market cap) |
+| **[Dynatrace Audit Trail (Grail)](https://www.dynatrace.com/)** | Built-in immutable audit logging powered by Grail tracking logins, RBAC updates, and DQL queries. | $7/host/mo (Foundation) + $0.20/GiB Grail logs | 15-day free trial (full platform) | $1.7B ARR ($15B+ market cap) |
+| **[Elastic Security](https://www.elastic.co/)** | Full-stack SIEM and security analytics on Elasticsearch with 365-day audit logging and searchable snapshots. | $0.09/GB ingested (Serverless Essentials) | 50 GB/month free forever (Serverless) | $1.4B ARR ($10B+ market cap) |
+| **[SolarWinds Security Event Manager](https://www.solarwinds.com/)** | SIEM with firewall/router security auditing and 300+ built-in PCI DSS, SOX, HIPAA, and DISA STIG templates. | $1,789/yr (~$149/mo) | 30-day free trial (full features) | $750M+ rev ($2.2B market cap) |
+| **[LogRhythm](https://www.logrhythm.com/)** | SIEM with NEI 08-09 compliance package, bundled audit reports, investigations, and alarms. | $3,000/mo (est. starting tier) | 14-day guided trial / POC | $400M+ ARR (merged w/ Exabeam) |
+| **[Sumo Logic](https://www.sumologic.com/)** | Cloud-native SIEM with pre-built audit apps, HIPAA, FedRAMP-Moderate, and ISO 27001 compliance. | $99/mo (or $3.14/GB ingested) | 30-day free trial (1 GB/day limit) | $300M+ ARR ($1.7B acq.) |
+| **[Vanta](https://www.vanta.com/)** | Compliance automation platform with Automated Test History and Audit Activity evidence tracking. | $625/mo ($7,500/yr starting) | 14-day guided trial / demo | $2.45B valuation ($100M+ ARR) |
+| **[Drata](https://drata.com/)** | Continuous compliance automation connecting to Okta, AWS, GCP, and GitHub for SOC 2 evidence collection. | $625/mo ($7,500/yr starting) | 14-day guided trial / demo | $2.0B valuation ($100M+ ARR) |
+| **[Panther](https://panther.com/)** | Detection-as-code SIEM with default audit log ingestion and webhook/forwarder support. | $3,000/mo ($50,000/yr enterprise min.) | 14-day guided trial / sandbox | $1.4B valuation ($30M+ ARR) |
 
 ## Open-Source GitHub Projects
 
