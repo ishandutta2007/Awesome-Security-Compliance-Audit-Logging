@@ -1,3 +1,5 @@
+![Awesome Security & Compliance Audit Logging Banner](assets/banner.svg)
+
 # Awesome Security & Compliance Audit Logging
 
 ## Top Security, Compliance & Immutable Audit Logging Ecosystem
