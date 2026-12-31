@@ -1,6 +1,6 @@
 # Awesome-Security-Compliance-Audit-Logging
 
-# Top Security & Compliance Audit Logging Ecosystem
+## Top Security & Compliance Audit Logging Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Immutable Audit Trails, Tamper-Evident Ledgers & Self-Hosted Compliance Logging*  
