@@ -1,12 +1,12 @@
-# Awesome-Security-Compliance-Audit-Logging
+# Awesome Security & Compliance Audit Logging
 
-## Top Security & Compliance Audit Logging Ecosystem
+## Top Security, Compliance & Immutable Audit Logging Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Immutable Audit Trails, Tamper-Evident Ledgers & Self-Hosted Compliance Logging*  
+**Curated Directory of Enterprise SaaS SIEMs, Compliance Automation & Open-Source Audit Logging Tools**  
+*Focused on Immutable Audit Trails, Tamper-Evident Ledgers, SOC 2 / ISO 27001 / HIPAA Evidence & Self-Hosted SIEMs*  
 **Last updated: March 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Security & Compliance Audit Logging**. These tools capture, sign, retain, and query tamper-evident records of user logins, API mutations, privilege escalations, and configuration changes—satisfying SOC 2, ISO 27001, HIPAA, PCI-DSS, GDPR, and forensic audit requirements [citation:1].
+This repository curates the leading **SaaS platforms** and **open-source GitHub projects** for **Security & Compliance Audit Logging**. These tools capture, cryptographically sign, retain, and query tamper-evident records of user logins, API mutations, privilege escalations, and configuration changes—helping engineering and security teams satisfy **SOC 2, ISO 27001, HIPAA, PCI-DSS, GDPR, and forensic audit** requirements.
 
 **Examples** include Splunk Cloud, Datadog Audit Trail, Dynatrace Audit Trail, Sumo Logic, Panther, CrowdStrike Falcon LogScale, Elastic Security, Vanta, Drata, and their open-source equivalents (the category leaders and notable projects).
 
