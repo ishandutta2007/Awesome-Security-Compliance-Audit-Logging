@@ -16,17 +16,17 @@ This repository curates the leading **SaaS platforms** and **open-source GitHub 
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global security information and event management (SIEM) and compliance audit logging market is estimated at **$6.5B–$8.2B** (2025–2026), driven by SOC 2, ISO 27001, HIPAA, and AI governance mandates. The sector is **moderately fragmented**: enterprise incumbents (Splunk, CrowdStrike, Datadog, Elastic) dominate large-scale log retention and SIEM workflows, while specialized compliance automation platforms (Vanta, Drata) and detection-as-code challengers (Panther) capture fast-growing mid-market and cloud-native segments.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -42,7 +42,7 @@ The global security information and event management (SIEM) and compliance audit
 | **[Drata](https://drata.com/)** | Continuous compliance automation connecting to Okta, AWS, GCP, and GitHub for SOC 2 evidence collection. | $625/mo ($7,500/yr starting) | 14-day guided trial / demo | $2.0B valuation ($100M+ ARR) |
 | **[Panther](https://panther.com/)** | Detection-as-code SIEM with default audit log ingestion and webhook/forwarder support. | $3,000/mo ($50,000/yr enterprise min.) | 14-day guided trial / sandbox | $1.4B valuation ($30M+ ARR) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Elastic Audit Logging (Elasticsearch + EDOT Collector)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Self-managed audit logging with 365-day retention**—EDOT Collector ships audit logs to Elasticsearch; one **ES|QL query** runs unchanged against hot data and mounted **searchable snapshots**. Configure a dedicated index template with a 365-day data stream lifecycle for long-term compliance retention. **Best for**: Elastic users wanting long-retention audit logs with searchable snapshots.
@@ -79,7 +79,7 @@ The global security information and event management (SIEM) and compliance audit
 
 **Frameworks for building custom systems**: For **tamper-evident hash-chained audit logging in Python**, **auditchain** provides HMAC-SHA256 sealing, checkpoints for tail-truncation detection, and CI-friendly verification—accepting that without a seal key, write-access attackers can rewrite and re-seal [citation:2]. For **a lightweight self-hosted SIEM on minimal hardware**, **Security Shallots** runs on Python and SQLite—no Elastic, no Docker—with alert ingestion and optional AI triage [citation:3]. For **self-hosted GRC with AI-agent access**, **Probo** provides 270+ MCP tools, immutable audit logs, and evidence chains [citation:4]. For **Linux kernel-level audit telemetry**, **auditd** captures syscalls and file access—accepting that rule design and log processing are required [citation:11]. For **long-retention audit logs on Elastic**, **EDOT Collector + ES|QL** with searchable snapshots enables 365-day retention—accepting that lifecycle retention is a minimum mechanism [citation:5]. **No open-source project matches Splunk Cloud's mature compliance correlation rules** or **Drata's continuous SOC 2 evidence collection with vendor-backed attestations**—those are commercial platform capabilities [citation:14][citation:15].
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -88,7 +88,7 @@ The global security information and event management (SIEM) and compliance audit
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Audit logging vs. compliance automation are distinct**: **auditchain**, **auditd**, and **Graylog AuditD** provide **tamper-evident audit trails**—they record and verify who did what [citation:2][citation:11]. **Vanta** and **Drata** are **compliance automation platforms**—they collect evidence, track control history, and prepare for audits [citation:13][citation:14]. **Splunk**, **Datadog**, and **Panther** are **SIEM/log analytics platforms**—they store and query audit logs at scale [citation:7][citation:8][citation:15]. These solve different problems and are often combined.
