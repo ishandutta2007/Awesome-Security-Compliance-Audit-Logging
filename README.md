@@ -50,31 +50,31 @@ The global security information and event management (SIEM) and compliance audit
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Elastic Audit Logging (Elasticsearch + EDOT Collector)](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elastic Audit Logging (Elasticsearch + EDOT Collector)](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Self-managed audit logging with 365-day retention**—EDOT Collector ships audit logs to Elasticsearch; one **ES|QL query** runs unchanged against hot data and mounted **searchable snapshots**. Configure a dedicated index template with a 365-day data stream lifecycle for long-term compliance retention. **Best for**: Elastic users wanting long-retention audit logs with searchable snapshots.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   **High-performance observability data pipeline**—built in Rust for collecting, transforming, and routing security and audit logs to S3, ClickHouse, Elasticsearch, or SIEMs with guaranteed delivery and low overhead. **Best for**: high-throughput audit log routing, PII redaction, and schema normalization.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   **Open-source XDR and SIEM platform**—provides host-based intrusion detection, file integrity monitoring (FIM), log data analysis, and built-in compliance dashboards for PCI DSS, HIPAA, GDPR, and NIST 800-53. **Best for**: teams needing an all-in-one self-hosted SIEM with compliance reporting.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   **Community-driven, Apache 2.0-licensed search and analytics suite**—includes Security Analytics, immutable index state management, and audit logging plugins for tracking cluster access and query activity. **Best for**: organizations wanting an open-source, vendor-neutral log analytics and SIEM backend.
 
-- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
+- **[Fluentd](https://github.com/fluent/fluentd)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluentd?style=social&color=white)](https://github.com/fluent/fluentd/stargazers)  
   **Unified logging layer (CNCF graduated)**—decouples data sources from backend systems with 500+ plugins for collecting, filtering, and archiving audit trails to immutable object storage. **Best for**: Kubernetes and cloud-native environments needing standardized audit log collection.
 
-- **[Graylog (with AuditD Processing Pack)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog (with AuditD Processing Pack)](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   **Centralized log management with Linux AuditD processing**—extracts, normalizes, and enriches AuditD events (`event_outcome`, real/effective/audit user IDs) so you can trace actions even after `su` or `sudo`. **Best for**: organizations wanting AuditD logs searchable alongside other security data.
 
-- **[Probo](https://github.com/getprobo/probo)** [![GitHub stars](https://img.shields.io/github/stars/getprobo/probo?style=social&color=white)](https://github.com/getprobo/probo/stargazers)  
+- **[Probo](https://github.com/getprobo/probo)** [![GitHub_Stars](https://img.shields.io/github/stars/getprobo/probo?style=social&color=white)](https://github.com/getprobo/probo/stargazers)  
   **Self-hostable GRC platform for engineering and security teams** (ISC licensed)—covers risk management, controls, vendor risk, access reviews, **immutable audit logs**, and evidence chains with **270+ MCP tools** for AI-agent workflows. **Best for**: engineering-led compliance teams wanting self-hosted GRC.
 
-- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
   **Centralized security and audit logging for Hadoop/data lake ecosystems**—captures access decisions and policy enforcement events across HDFS, Hive, HBase, Kafka, and Trino. **Best for**: data engineering teams needing fine-grained data access audit trails.
 
-- **[auditd (Linux Audit Framework)](https://github.com/linux-audit/audit-userspace)** [![GitHub stars](https://img.shields.io/github/stars/linux-audit/audit-userspace?style=social&color=white)](https://github.com/linux-audit/audit-userspace/stargazers)  
+- **[auditd (Linux Audit Framework)](https://github.com/linux-audit/audit-userspace)** [![GitHub_Stars](https://img.shields.io/github/stars/linux-audit/audit-userspace?style=social&color=white)](https://github.com/linux-audit/audit-userspace/stargazers)  
   **Linux kernel-level audit logging**—records syscalls, file access, user logins, privilege escalation, and AuditD configuration changes directly from the kernel. **Best for**: Linux systems needing kernel-level audit telemetry.
 
 - **[auditchain](https://pypi.org/project/auditchain/)** *(PyPI)*  
